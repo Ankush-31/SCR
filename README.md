@@ -2,7 +2,8 @@
 
 **Hassan Transit Guide** is a civic-service public transportation information and route assistance prototype for **Hassan, Karnataka**, built with **React + Vite** in [`website/`](./website) alongside the existing Flutter starter project (`lib/`, `pubspec.yaml`, `android/`, `ios/`, `web/`).
 
-- **Live Public Website (Netlify):** https://hassan-transit-guide.netlify.app
+- **Live GitHub Pages URL:** https://ankush-31.github.io/SCR/ (auto-updates on every push to `main`)
+- **Live Netlify URL:** https://hassan-transit-guide.netlify.app
 - **Detailed Architecture Guide:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 
 > **Demo Disclaimer:** *Route, fare, and timing information may change. Verify with the operator before travel.*  

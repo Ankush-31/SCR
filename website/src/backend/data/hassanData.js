@@ -3,6 +3,7 @@
  * All timings, fares, distances, and accessibility notes are illustrative sample data
  * and must NOT be presented as official KSRTC/RTO schedules or real-time GPS feeds.
  */
+import { assetUrl } from '../services/assets';
 
 export const INITIAL_STOPS = [
   {
@@ -24,7 +25,7 @@ export const INITIAL_STOPS = [
     accessibility: ['Wheelchair ramp (Demo)', 'Covered bays', 'Seating & drinking water'],
     accessible: true,
     shelter: true,
-    imageUrl: '/images/ksrtc-bus-stand.jpg',
+    imageUrl: assetUrl('/images/ksrtc-bus-stand.jpg'),
   },
   {
     id: 'old-bus-stand',
@@ -45,7 +46,7 @@ export const INITIAL_STOPS = [
     accessibility: ['Step-free platform entry', 'Covered waiting shed'],
     accessible: true,
     shelter: true,
-    imageUrl: '/images/hassan-city-transit.jpg',
+    imageUrl: assetUrl('/images/hassan-city-transit.jpg'),
   },
   {
     id: 'nr-circle',
@@ -66,7 +67,7 @@ export const INITIAL_STOPS = [
     accessibility: ['Curb-level boarding', 'Nearby auto stand'],
     accessible: true,
     shelter: true,
-    imageUrl: '/images/hassan-city-transit.jpg',
+    imageUrl: assetUrl('/images/hassan-city-transit.jpg'),
   },
   {
     id: 'railway-station',
@@ -87,7 +88,7 @@ export const INITIAL_STOPS = [
     accessibility: ['Wide paved bay (Demo)', 'Prepaid/demo auto stand nearby'],
     accessible: true,
     shelter: true,
-    imageUrl: '/images/railway-station.jpg',
+    imageUrl: assetUrl('/images/railway-station.jpg'),
   },
   {
     id: 'hims-hospital',
@@ -493,7 +494,7 @@ export const TOURIST_DESTINATIONS = [
     modesShort: 'KSRTC Bus, Taxi',
     bestTimeShort: '07:30 AM',
     summary: '12th-century Hoysala stone architecture. Easily reached by direct KSRTC bus from Bay 7.',
-    imageUrl: '/images/belur.jpg',
+    imageUrl: assetUrl('/images/belur.jpg'),
     departureWindow: '6:45 AM – 9:00 AM (cooler weather & shorter queues)',
     transportChoices: [
       'Direct KSRTC / local bus from Hassan New KSRTC Bus Stand (approx. ₹45–₹65 demo)',
@@ -517,7 +518,7 @@ export const TOURIST_DESTINATIONS = [
     modesShort: 'Bus, Taxi, Auto',
     bestTimeShort: '08:00 AM',
     summary: 'Twin-shrine stone marvel with landscaped lawns. Combine with Belur via local shuttle bus.',
-    imageUrl: '/images/halebidu.jpg',
+    imageUrl: assetUrl('/images/halebidu.jpg'),
     departureWindow: '7:00 AM – 9:30 AM or 3:30 PM – 4:30 PM',
     transportChoices: [
       'Local bus via Hagare or connecting bus from Belur Bus Stand',
@@ -540,7 +541,7 @@ export const TOURIST_DESTINATIONS = [
     modesShort: 'KSRTC Bus, Taxi',
     bestTimeShort: '06:30 AM',
     summary: '650+ carved stone steps up Vindhyagiri Hill. Climb barefoot early before the stone warms up.',
-    imageUrl: '/images/shravanabelagola.jpg',
+    imageUrl: assetUrl('/images/shravanabelagola.jpg'),
     departureWindow: '6:15 AM – 8:00 AM (climb steps before midday sun)',
     transportChoices: [
       'KSRTC bus to Channarayapatna + short local bus/auto to Shravanabelagola',
@@ -564,7 +565,7 @@ export const TOURIST_DESTINATIONS = [
     modesShort: 'Local Bus, Auto',
     bestTimeShort: '04:00 PM',
     summary: 'Scenic reservoir embankment south of Hassan. Best visited in late afternoon or post-monsoon.',
-    imageUrl: '/images/gorur.jpg',
+    imageUrl: assetUrl('/images/gorur.jpg'),
     departureWindow: '4:00 PM – 5:30 PM (pleasant sunset breeze)',
     transportChoices: [
       'Local buses towards Gorur / Arkalgud from Hassan Bus Stand',
@@ -587,7 +588,7 @@ export const TOURIST_DESTINATIONS = [
     modesShort: 'Auto, Taxi',
     bestTimeShort: '06:45 AM',
     summary: '19th-century Gothic church ruins beside the Hemavathi backwaters. Final 4 km via rural road.',
-    imageUrl: '/images/shettihalli.jpg',
+    imageUrl: assetUrl('/images/shettihalli.jpg'),
     departureWindow: '6:30 AM – 8:30 AM or 4:15 PM – 5:30 PM',
     transportChoices: [
       'Auto-rickshaw or taxi (last 4 km is a rural approach road)',
@@ -610,7 +611,7 @@ export const TOURIST_DESTINATIONS = [
     modesShort: 'KSRTC Bus, Train',
     bestTimeShort: '07:00 AM',
     summary: 'Star-shaped 18th-century hill fort overlooking the Western Ghats along NH-75.',
-    imageUrl: '/images/sakleshpur.jpg',
+    imageUrl: assetUrl('/images/sakleshpur.jpg'),
     departureWindow: '6:30 AM – 9:00 AM',
     transportChoices: [
       'Frequent KSRTC Mangaluru/Sakleshpur-bound buses from New KSRTC Bus Stand',

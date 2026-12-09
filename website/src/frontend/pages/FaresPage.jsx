@@ -3,6 +3,7 @@ import { Calculator, Car, Info, Moon, Sun } from 'lucide-react';
 import { useTransit } from '../../backend/state/TransitContext';
 import { calculateEstimatedFare } from '../../backend/services/journeyPlanner';
 import { DemoBadge, DemoNotice } from '../components/DemoBadge';
+import { assetUrl } from '../../backend/services/assets';
 
 const PRESET_DISTANCES = [
   { label: 'Railway Station ↔ N.R. Circle (~1.5 km)', km: 1.5 },
@@ -62,9 +63,9 @@ export function FaresPage() {
         >
           <div style={{ width: 140, height: 96, flexShrink: 0 }}>
             <picture>
-              <source srcSet="/images/hassan-city-transit.jpg" type="image/jpeg" />
+              <source srcSet={assetUrl('/images/hassan-city-transit.jpg')} type="image/jpeg" />
               <img
-                src="/images/hassan-city-transit.jpg"
+                src={assetUrl('/images/hassan-city-transit.jpg')}
                 alt="Auto-rickshaw and city bus on a Hassan street"
                 style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
               />

@@ -17,6 +17,7 @@ import { useTransit } from '../../backend/state/TransitContext';
 import { POPULAR_TRIPS, TOURIST_DESTINATIONS } from '../../backend/data/hassanData';
 import { DemoBadge, DemoNotice } from '../components/DemoBadge';
 import { MapPlaceholder } from '../components/MapPlaceholder';
+import { assetUrl } from '../../backend/services/assets';
 
 export function HomePage() {
   const { t, lang, stops, journeyQuery, setJourneyQuery, navigate } = useTransit();
@@ -53,9 +54,9 @@ export function HomePage() {
   };
 
   const tripThumbMap = {
-    'new-ksrtc': '/images/ksrtc-bus-stand.jpg',
-    'railway-station': '/images/railway-station.jpg',
-    'old-bus-stand': '/images/hassan-city-transit.jpg',
+    'new-ksrtc': assetUrl('/images/ksrtc-bus-stand.jpg'),
+    'railway-station': assetUrl('/images/railway-station.jpg'),
+    'old-bus-stand': assetUrl('/images/hassan-city-transit.jpg'),
   };
 
   const featuredPlaces = TOURIST_DESTINATIONS.slice(0, 3);
@@ -130,9 +131,9 @@ export function HomePage() {
 
             <div className="hero-photo-card">
               <picture>
-                <source srcSet="/images/hassan-city-transit.jpg" type="image/jpeg" />
+                <source srcSet={assetUrl('/images/hassan-city-transit.jpg')} type="image/jpeg" />
                 <img
-                  src="/images/hassan-city-transit.jpg"
+                  src={assetUrl('/images/hassan-city-transit.jpg')}
                   alt="City bus and auto-rickshaw along a tree-lined civic avenue in Hassan, Karnataka"
                 />
               </picture>
@@ -259,7 +260,7 @@ export function HomePage() {
           </div>
           <div className="grid-3">
             {POPULAR_TRIPS.map((trip) => {
-              const thumb = tripThumbMap[trip.from] || '/images/hassan-city-transit.jpg';
+              const thumb = tripThumbMap[trip.from] || assetUrl('/images/hassan-city-transit.jpg');
               return (
                 <button
                   key={trip.label}

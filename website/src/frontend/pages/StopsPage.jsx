@@ -13,6 +13,7 @@ import { haversineKm } from '../../backend/services/journeyPlanner';
 import { DemoNotice } from '../components/DemoBadge';
 import { MapPlaceholder } from '../components/MapPlaceholder';
 import { ErrorState, LoadingCards } from '../components/StateBlocks';
+import { assetUrl } from '../../backend/services/assets';
 
 const AREAS = [
   'B.M. Road & City Centre',
@@ -244,11 +245,11 @@ export function StopsPage() {
                       <div className="stop-thumb-pic">
                         <picture>
                           <source
-                            srcSet={stop.imageUrl || '/images/hassan-city-transit.jpg'}
+                            srcSet={stop.imageUrl || assetUrl('/images/hassan-city-transit.jpg')}
                             type="image/jpeg"
                           />
                           <img
-                            src={stop.imageUrl || '/images/hassan-city-transit.jpg'}
+                            src={stop.imageUrl || assetUrl('/images/hassan-city-transit.jpg')}
                             alt={stop.name}
                             loading="lazy"
                           />
